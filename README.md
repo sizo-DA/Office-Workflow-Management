@@ -40,7 +40,7 @@ The following screenshots illustrate the main features of the application.
 
 ### 3. Feladatok lekérdezése – 1. nézet | Task search – View 1
 
-![Feladatok lekérdezése – 1. nézet – Task search – View 1](docs/screenshots/03_Task search_V01-Feladat_lekérdezés_01.JPG)
+![Feladatok lekérdezése – 1. nézet – Task search – View 1](docs/screenshots/03_Task%20search_V01-Feladat_lekérdezés_01.JPG)
 
 ### 4. Feladatok lekérdezése – 2. nézet | Task search – View 2
 
@@ -91,7 +91,7 @@ Office_Workflow_Management/
     ├── screenshots/
     │   ├── 01_Main_screen_and_data_entry-Kezdőképenyő_adatbevitel.JPG
     │   ├── 02_Task_list_and_task_completion-Feladatlista_és_lezárás.JPG
-    │   ├── 03_Task search_V01-Feladat_lekérdezés_01.JPG
+    │   ├── 03_Task%20search_V01-Feladat_lekérdezés_01.JPG
     │   ├── 03_Task_search_V02-Feladat_lekérdezés_02.JPG
     │   └── 04_Case_officer_summary-Ügyintézői_összesítés.JPG
     │
