@@ -32,6 +32,21 @@ A program megőrzi az elemzett munkafolyamat lényegét: a feladatok rögzítés
 - openpyxl – Excel-munkafüzetek olvasása és írása
 - Jupyter Notebook – a programkód és a magyarázó dokumentáció megjelenítése
 
+## Továbbfejlesztési lehetőségek – 2.0
+
+A jelenlegi, Excel-alapú asztali alkalmazás egy lehetséges továbbfejlesztési iránya a teljes munkafolyamat adatbázis-alapú és webes környezetbe történő áthelyezése.
+
+A tervezett 2.0-s változat főbb elemei:
+
+- **Adatbázis:** az Excel-fájl helyett központi adatbázis – például PostgreSQL – tárolná a projektekkel, feladatokkal, ügyintézőkkel és határidőkkel kapcsolatos adatokat.
+- **Webes kezelőfelület:** az alkalmazás böngészőből lenne elérhető, így nem lenne szükség a program külön telepítésére az egyes munkaállomásokon.
+- **Többfelhasználós működés:** a munkatársak saját jogosultságuknak megfelelően férhetnének hozzá a feladatokhoz és az azokhoz kapcsolódó adatokhoz.
+- **Központi adatkezelés:** a feladatok állapota, a határidők, a lezárások és a munkaterhelési adatok egyetlen központi rendszerben lennének követhetők.
+
+A továbbfejlesztés célja egy olyan többfelhasználós irodai munkafolyamat-kezelő rendszer kialakítása, amely a jelenlegi alkalmazás funkcionális alapjaira épít, de már központi adatkezelést és hálózati elérést biztosít.
+
+**A 2.0-s változat fejlesztési koncepció, nem része a jelenleg bemutatott 1.0-s alkalmazásnak.**
+
 ## Mappaszerkezet
 
 ```text
