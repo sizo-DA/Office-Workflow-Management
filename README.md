@@ -24,6 +24,32 @@ A program megőrzi az elemzett munkafolyamat lényegét: a feladatok rögzítés
 - **Ügyintézői összesítés:** kimutatás ügyintéző és dátumtartomány alapján, a feladatok és ingatlanok számával, valamint a nyitott és lezárt feladatokkal.
 - **Adatvédelem és adatbiztonság támogatása:** az Excel-munkafüzet módosítása előtt a program biztonsági másolatot készít.
 
+## Alkalmazásképernyők | Application Screenshots
+
+Az alábbi képernyőképek az alkalmazás főbb funkcióit mutatják be.
+
+The following screenshots illustrate the main features of the application.
+
+### 1. Kezdőképernyő és adatbevitel | Main screen and data entry
+
+![Kezdőképernyő és adatbevitel – Main screen and data entry](docs/screenshots/01_kezdőképernyő_adatbevitel.png)
+
+### 2. Feladatlista és lezárás | Task list and task completion
+
+![Feladatlista és lezárás – Task list and task completion](docs/screenshots/02_feladatlista_és_lezárás.png)
+
+### 3. Feladatok lekérdezése – 1. nézet | Task search – View 1
+
+![Feladatok lekérdezése – 1. nézet – Task search – View 1](docs/screenshots/03_feladat_lekérdezés_01.png)
+
+### 4. Feladatok lekérdezése – 2. nézet | Task search – View 2
+
+![Feladatok lekérdezése – 2. nézet – Task search – View 2](docs/screenshots/03_feladat_lekérdezés_02.png)
+
+### 5. Ügyintézői összesítés | Case officer summary
+
+![Ügyintézői összesítés – Case officer summary](docs/screenshots/04_ügyintézői_összesítés.png)
+
 ## Technológiai háttér
 
 - Python
@@ -63,6 +89,12 @@ Office_Workflow_Management/
 │
 └── docs/
     ├── screenshots/
+    │   ├── 01_kezdőképernyő_adatbevitel.png
+    │   ├── 02_feladatlista_és_lezárás.png
+    │   ├── 03_feladat_lekérdezés_01.png
+    │   ├── 03_feladat_lekérdezés_02.png
+    │   └── 04_ügyintézői_összesítés.png
+    │
     └── images/
 ```
 
