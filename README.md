@@ -32,23 +32,23 @@ The following screenshots illustrate the main features of the application.
 
 ### 1. Kezdőképernyő és adatbevitel | Main screen and data entry
 
-![Kezdőképernyő és adatbevitel – Main screen and data entry](docs/screenshots/01_kezdőképernyő_adatbevitel.png)
+![Kezdőképernyő és adatbevitel – Main screen and data entry](docs/screenshots/01_Main_screen_and_data_entry-Kezdőképenyő_adatbevitel.JPG)
 
 ### 2. Feladatlista és lezárás | Task list and task completion
 
-![Feladatlista és lezárás – Task list and task completion](docs/screenshots/02_feladatlista_és_lezárás.png)
+![Feladatlista és lezárás – Task list and task completion](docs/screenshots/02_Task_list_and_task_completion-Feladatlista_és_lezárás.JPG)
 
 ### 3. Feladatok lekérdezése – 1. nézet | Task search – View 1
 
-![Feladatok lekérdezése – 1. nézet – Task search – View 1](docs/screenshots/03_feladat_lekérdezés_01.png)
+![Feladatok lekérdezése – 1. nézet – Task search – View 1](docs/screenshots/03_Task search_V01-Feladat_lekérdezés_01.JPG)
 
 ### 4. Feladatok lekérdezése – 2. nézet | Task search – View 2
 
-![Feladatok lekérdezése – 2. nézet – Task search – View 2](docs/screenshots/03_feladat_lekérdezés_02.png)
+![Feladatok lekérdezése – 2. nézet – Task search – View 2](docs/screenshots/03_Task_search_V02-Feladat_lekérdezés_02.JPG)
 
 ### 5. Ügyintézői összesítés | Case officer summary
 
-![Ügyintézői összesítés – Case officer summary](docs/screenshots/04_ügyintézői_összesítés.png)
+![Ügyintézői összesítés – Case officer summary](docs/screenshots/04_Case_officer_summary-Ügyintézői_összesítés.JPG)
 
 ## Technológiai háttér
 
@@ -89,11 +89,11 @@ Office_Workflow_Management/
 │
 └── docs/
     ├── screenshots/
-    │   ├── 01_kezdőképernyő_adatbevitel.png
-    │   ├── 02_feladatlista_és_lezárás.png
-    │   ├── 03_feladat_lekérdezés_01.png
-    │   ├── 03_feladat_lekérdezés_02.png
-    │   └── 04_ügyintézői_összesítés.png
+    │   ├── 01_Main_screen_and_data_entry-Kezdőképenyő_adatbevitel.JPG
+    │   ├── 02_Task_list_and_task_completion-Feladatlista_és_lezárás.JPG
+    │   ├── 03_Task search_V01-Feladat_lekérdezés_01.JPG
+    │   ├── 03_Task_search_V02-Feladat_lekérdezés_02.JPG
+    │   └── 04_Case_officer_summary-Ügyintézői_összesítés.JPG
     │
     └── images/
 ```
