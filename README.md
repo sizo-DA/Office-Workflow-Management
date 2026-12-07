@@ -64,7 +64,7 @@ A jelenlegi, Excel-alapú asztali alkalmazás egy lehetséges továbbfejlesztés
 
 A tervezett 2.0-s változat főbb elemei:
 
-- **Adatbázis:** az Excel-fájl helyett központi adatbázis – például PostgreSQL – tárolná a projektekkel, feladatokkal, ügyintézőkkel és határidőkkel kapcsolatos adatokat.
+- **Adatbázis:** az Excel-fájl helyett központi adatbázis – például PostgreSQL – tárolná a feladatokkal, ügyekkel, ügyintézőkkel, ingatlanokkal és határidőkkel kapcsolatos adatokat.
 - **Webes kezelőfelület:** az alkalmazás böngészőből lenne elérhető, így nem lenne szükség a program külön telepítésére az egyes munkaállomásokon.
 - **Többfelhasználós működés:** a munkatársak saját jogosultságuknak megfelelően férhetnének hozzá a feladatokhoz és az azokhoz kapcsolódó adatokhoz.
 - **Központi adatkezelés:** a feladatok állapota, a határidők, a lezárások és a munkaterhelési adatok egyetlen központi rendszerben lennének követhetők.
@@ -72,6 +72,50 @@ A tervezett 2.0-s változat főbb elemei:
 A továbbfejlesztés célja egy olyan többfelhasználós irodai munkafolyamat-kezelő rendszer kialakítása, amely a jelenlegi alkalmazás funkcionális alapjaira épít, de már központi adatkezelést és hálózati elérést biztosít.
 
 **A 2.0-s változat fejlesztési koncepció, nem része a jelenleg bemutatott 1.0-s alkalmazásnak.**
+
+## Adatelemzési lehetőségek
+
+Az alkalmazásban keletkező strukturált adatok nemcsak a napi munkavégzés támogatására, hanem későbbi adatelemzési feladatokra is felhasználhatók. A továbbfejlesztés egyik lehetséges iránya ezért egy olyan elemzési réteg kialakítása, amely a munkafolyamatok és az ügyek adatainak vizsgálatával támogatja a vezetői döntéseket és a működés értékelését.
+
+Az elemzési lehetőségek két fő területre bonthatók.
+
+### 1. Munkatársi aktivitás és munkavégzés elemzése
+
+A feladatok rögzítési, átadási és lezárási adatainak vizsgálatával elemezhetővé válhat a munkatársak aktivitása és a szervezeti munkaterhelés alakulása.
+
+Lehetséges elemzési szempontok:
+
+- az elvégzett és lezárt feladatok száma, időbeli alakulása;
+- a munkatársakhoz rendelt és a még nyitott feladatok mennyisége;
+- a feladatok átfutási ideje;
+- a határidőre és késve teljesített feladatok aránya;
+- a munkaterhelés időbeli változása és munkatársak közötti megoszlása.
+
+Az elemzések célja a munkafolyamatok hatékonyságának, a terhelés eloszlásának és a szervezési folyamatoknak az áttekintése.
+
+### 2. Ügy- és ingatlanadatok elemzése
+
+Az ügyekhez és az ingatlanokhoz kapcsolódó adatok vizsgálata lehetőséget adhat az ügyállomány összetételének és változásainak feltárására.
+
+Lehetséges elemzési szempontok:
+
+- az ügytípusok megoszlása és időbeli változása;
+- az ügyek számának alakulása különböző időszakokban;
+- az ingatlantípusok és az ingatlanok számának megoszlása;
+- az egyes ügytípusokhoz kapcsolódó ingatlanadatok összehasonlítása;
+- az ügyállomány összetételének és változásainak vizsgálata.
+
+Az elemzések eredményei táblázatok, statisztikai összesítések és interaktív vizualizációk formájában jeleníthetők meg.
+
+### Az adatelemzési fejlesztési irány célja
+
+A két elemzési terület együttesen lehetőséget teremthet arra, hogy az alkalmazás ne csak az egyedi ügyek és feladatok kezelését, hanem a teljes munkafolyamat adatvezérelt áttekintését is támogassa.
+
+Az adatbázis-alapú 2.0-s változat megfelelő alapot biztosíthatna az adatok rendszeres feldolgozásához, a kimutatások automatizálásához és később egy interaktív vezetői elemzőfelület kialakításához.
+
+Az elemzések során a munkatársi aktivitás mutatóit az ügyek eltérő összetettségével és a munkaterheléssel együtt szükséges értelmezni; az egyes mutatók önmagukban nem tekinthetők a munkavégzés minőségi értékelésének.
+
+**Az adatelemzési funkciók fejlesztési lehetőségek; nem részei a jelenleg bemutatott 1.0-s alkalmazásnak.**
 
 ## Mappaszerkezet
 
